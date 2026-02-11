@@ -1,6 +1,5 @@
-# Cloud Analytics Pro Dashboard ☁️
+# Cloud Analytics Dashboard
 
-![Project Preview](https://project2026.lovestoblog.com/final_project/index.php) ## Project Overview
 A full-stack business and financial analytics dashboard developed with **PHP**, **MySQL**, and **JavaScript**. This project demonstrates end-to-end data flow: from creating a custom database architecture and RESTful APIs to asynchronous external data integration and modern frontend visualization.
 
 **Live Demo:** [project2026.lovestoblog.com/final_project](http://project2026.lovestoblog.com/final_project/index.php)
